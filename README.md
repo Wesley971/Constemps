@@ -61,3 +61,5 @@ Guide pas à pas et dépannage : [`docs/LANCER-EN-LOCAL.md`](docs/LANCER-EN-LOCA
 ---
 
 Wesley Abdoul, développeur full stack TypeScript · [LinkedIn](https://www.linkedin.com/in/wesley-abdoul-ab2b36313) · [Portfolio](https://wesley971.github.io/Portfolio-Gold/)
+
+© 2026 Wesley Abdoul. Tous droits réservés. Code visible à titre de démonstration, réutilisation interdite sans mon accord écrit.
